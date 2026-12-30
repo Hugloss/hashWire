@@ -1,6 +1,6 @@
 # AGENTS.md — hashWire
 
-> Repository-wide instructions for coding agents. **This is a public, PyPI-published cryptographic commitment library.** Treat mathematical correctness, deterministic verification and published API compatibility as higher priority than refactoring style. Read [README.md](README.md), [pyproject.toml](pyproject.toml) and [LICENSE](LICENSE) before changing source or releasing a package.
+> Repository-wide instructions for coding agents. **This is a public, PyPI-published cryptographic commitment library.** Treat mathematical correctness, deterministic verification and published API compatibility as higher priority than refactoring style. Use [README.md](README.md) and [pyproject.toml](pyproject.toml) for the affected interface. Check [LICENSE](LICENSE) when licensing, third-party materials or distribution change.
 
 ## Mission and one-owner architecture
 
